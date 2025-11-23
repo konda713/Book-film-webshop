@@ -77,7 +77,7 @@
 
             </div>
             <div class="offcanvas-bottom position-fixed bottom-0 p-3">
-                <a class="btn btn-success" href="">Checkout</a>
+                <a class="btn btn-success" href="/orders">Checkout</a>
             </div>
         </div>
     </div>

@@ -5,6 +5,7 @@ use Laravel\Fortify\Features;
 use Livewire\Volt\Volt;
 use App\Http\Controllers\MovieController;
 use App\Http\Controllers\OrdersController;
+use App\Http\Controllers\OrderController;
 
 
 
@@ -16,6 +17,7 @@ Route::get('/dashboard', function () {return view('dashboard'); }) ->name('dashb
 
 Route::get('auth/login', function () {return view('login'); })->name('login');
 Route::get('auth/register', function () {return view('register'); })->name('register');
+Route::get('/orders', [OrdersController::class, 'index'])->name('orders.index');
 
 
 //CRUD in routes
@@ -43,5 +45,6 @@ Route::middleware(['auth'])->group(function () {
             ),
         )
         ->name('two-factor.show');
+   
 });
 
